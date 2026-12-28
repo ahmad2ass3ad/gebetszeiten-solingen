@@ -1,0 +1,41 @@
+name: GebetszeitenSolingen
+options:
+  bundleIdPrefix: com.ahmad
+  deploymentTarget:
+    iOS: "16.0"
+  createIntermediateGroups: true
+targets:
+  GebetszeitenSolingen:
+    type: application
+    platform: iOS
+    sources:
+      - GebetszeitenSolingen
+    info:
+      path: GebetszeitenSolingen/Info.plist
+      properties:
+        CFBundleDisplayName: Gebetszeiten
+        UILaunchStoryboardName: ""
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+        NSLocationWhenInUseUsageDescription: Der Standort wird nur für den Qibla-Kompass genutzt. Es wird nichts gespeichert oder gesendet.
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.ahmad.gebetszeiten.solingen
+        PRODUCT_NAME: GebetszeitenSolingen
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        CODE_SIGN_STYLE: Automatic
+schemes:
+  GebetszeitenSolingen:
+    build:
+      targets:
+        GebetszeitenSolingen: all
+    run:
+      config: Debug
+    archive:
+      config: Release
